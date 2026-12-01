@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "phrase-001",
+    "content": "我头晕或胸闷，请尽快来看我",
+    "sortOrder": 1,
+    "isActive": true
+  },
+  {
+    "id": "phrase-002",
+    "content": "训练时这里疼，请帮我看看动作",
+    "sortOrder": 2,
+    "isActive": true
+  },
+  {
+    "id": "phrase-003",
+    "content": "请扶我起身或陪我去洗手间",
+    "sortOrder": 3,
+    "isActive": true
+  },
+  {
+    "id": "phrase-004",
+    "content": "今天有点累，我想休息一会儿",
+    "sortOrder": 4,
+    "isActive": true
+  },
+  {
+    "id": "phrase-005",
+    "content": "请帮我调整今天的康复训练",
+    "sortOrder": 5,
+    "isActive": true
+  },
+  {
+    "id": "phrase-006",
+    "content": "请帮我联系家人或照护者",
+    "sortOrder": 6,
+    "isActive": true
+  }
+]

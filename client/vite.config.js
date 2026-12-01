@@ -6,6 +6,10 @@ export default defineConfig({
   plugins: [vue()],
   server: {
     port: 5173,
-    host: true // 允许局域网手机访问
+    host: true, // 允许局域网手机访问
+    proxy: {
+      // 手机真机调试：API 走 vite 同源代理，避免 3000 端口被防火墙拦截
+      '/api': 'http://localhost:3000'
+    }
   }
 })

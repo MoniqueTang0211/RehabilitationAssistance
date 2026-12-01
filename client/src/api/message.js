@@ -1,4 +1,17 @@
-// 快捷语句与留言接口（负责人：C）
-// TODO(C)：实现 getPhrases() → GET /phrases
-// TODO(C)：实现 sendMessage({ type, quickPhraseId, content }) → POST /messages
 import request from './request'
+
+export function getPhrases() {
+  return request.get('/phrases')
+}
+
+export function sendMessage(payload) {
+  return request.post('/messages', payload)
+}
+
+export function getMyMessages() {
+  return request.get('/messages')
+}
+
+export function revokeMessage(id) {
+  return request.delete(`/messages/${id}`)
+}
