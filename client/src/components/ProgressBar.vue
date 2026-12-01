@@ -16,10 +16,11 @@ defineProps({
 
 <style scoped>
 .progress-num {
-  font-size: var(--font-xl);
+  font-size: clamp(24px, calc(var(--font-xl) * 0.75), 34px);
   font-weight: 700;
   color: var(--color-primary);
   margin-bottom: 12px;
+  overflow-wrap: anywhere;
 }
 
 .progress-track {

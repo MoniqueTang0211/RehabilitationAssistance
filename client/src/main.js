@@ -7,4 +7,4 @@ import './styles/global.css'
 
 document.documentElement.dataset.font = store.fontSize
 
-createApp(App).use(router).use(store).mount('#app')
+createApp(App).use(router).mount('#app')

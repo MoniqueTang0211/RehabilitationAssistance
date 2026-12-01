@@ -9,28 +9,30 @@
 }
 
 [data-font='small'] {
-  --font-base: 20px;
-  --font-lg: 24px;
+  --font-base: 18px;
+  --font-lg: 22px;
   --font-xl: 28px;
 }
 
 [data-font='large'] {
-  --font-base: 24px;
+  --font-base: 26px;
   --font-lg: 30px;
   --font-xl: 40px;
 }
 
 /* 配色与间距 */
 :root {
-  --color-primary: #2e7d32;   /* 主色：沉稳绿，适老亲和 */
-  --color-primary-light: #e8f5e9;
-  --color-warning: #ef6c00;
-  --color-danger: #c62828;
-  --color-text: #212121;
-  --color-text-secondary: #616161;
-  --color-bg: #f5f6f7;
+  --color-primary: #397b5a;
+  --color-primary-dark: #286242;
+  --color-primary-light: #edf6f0;
+  --color-secondary: #d89a46;
+  --color-warning: #b86d1d;
+  --color-danger: #bd4545;
+  --color-text: #25312b;
+  --color-text-secondary: #66736c;
+  --color-bg: #f4f7f5;
   --color-card: #ffffff;
-  --radius: 12px;
-  --gap: 16px;
-  --btn-height: 60px;         /* 适老化大按钮高度 */
+  --radius: 18px;
+  --gap: 18px;
+  --btn-height: 64px;
 }

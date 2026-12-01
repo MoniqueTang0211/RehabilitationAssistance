@@ -15,3 +15,11 @@ export function saveSettings({ fontSize }) {
 export function saveSecurityQuestion({ currentPassword, securityQuestion, securityAnswer }) {
   return request.put('/user/security-question', { currentPassword, securityQuestion, securityAnswer })
 }
+
+export function getEmergencyContacts() {
+  return request.get('/user/emergency-contacts')
+}
+
+export function saveEmergencyContacts(contacts) {
+  return request.put('/user/emergency-contacts', { contacts })
+}

@@ -161,7 +161,7 @@ async function onSubmit() {
       <AppIcon name="activity" :size="64" />
     </div>
     <h1 class="login-title">老年康复辅助平台</h1>
-    <p class="login-sub">{{ mode === 'login' ? '请登录您的账号' : '创建新账号' }}</p>
+    <p class="login-sub">{{ mode === 'login' ? '陪伴您的康复之旅' : '创建账号，开启康复之旅' }}</p>
 
     <form class="login-form card" @submit.prevent="onSubmit">
       <label class="field">
@@ -170,7 +170,7 @@ async function onSubmit() {
       </label>
       <label v-if="mode === 'register'" class="field">
         <span class="field-label">称呼</span>
-        <input v-model="name" type="text" placeholder="请输入您的称呼，如：张爷爷" autocomplete="name" />
+        <input v-model="name" type="text" placeholder="如：张爷爷" autocomplete="name" />
       </label>
       <label v-if="mode === 'register'" class="field">
         <span class="field-label">年龄（选填）</span>
@@ -181,7 +181,7 @@ async function onSubmit() {
         <input
           v-model="password"
           type="password"
-          :placeholder="mode === 'register' ? '请设置密码（至少 6 位）' : '请输入密码'"
+          :placeholder="mode === 'register' ? '至少 6 位' : '请输入密码'"
           :autocomplete="mode === 'register' ? 'new-password' : 'current-password'"
         />
       </label>
@@ -201,7 +201,7 @@ async function onSubmit() {
         <input
           v-model="securityAnswer"
           type="text"
-          placeholder="请填写答案（2-30 个字，请记牢）"
+          placeholder="2-30 个字"
           autocomplete="off"
         />
       </label>
@@ -300,14 +300,30 @@ async function onSubmit() {
 <style scoped>
 .login-page {
   min-height: 100vh;
-  padding-top: 80px;
+  width: min(100%, 430px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 16px;
+  background:
+    radial-gradient(circle at 50% 18%, rgba(57, 123, 90, 0.12), transparent 180px),
+    linear-gradient(180deg, #fbfdfc 0%, #eef4f0 100%);
 }
 
 .login-logo {
   display: flex;
+  align-items: center;
   justify-content: center;
+  width: 96px;
+  height: 96px;
   margin-bottom: 12px;
+  border: 1px solid rgba(57, 123, 90, 0.12);
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.92);
   color: var(--color-primary);
+  box-shadow: 0 16px 36px rgba(57, 123, 90, 0.12);
 }
 
 .login-title {
@@ -321,6 +337,13 @@ async function onSubmit() {
   font-size: var(--font-base);
   color: var(--color-text-secondary);
   margin: 12px 0 32px;
+}
+
+.login-form {
+  width: 100%;
+  margin: 0;
+  padding: 24px;
+  border-radius: 24px;
 }
 
 .field {

@@ -4,7 +4,13 @@ import { reactive } from 'vue'
 
 const state = reactive({
   token: localStorage.getItem('token') || '',
-  userInfo: null, // { id, username, name, age, fontSize }
+  userInfo: (() => {
+    try {
+      return JSON.parse(localStorage.getItem('rehab-user') || 'null')
+    } catch {
+      return null
+    }
+  })(), // { id, username, name, age, fontSize }
   fontSize: localStorage.getItem('fontSize') || 'medium'
 })
 
@@ -42,6 +48,9 @@ export function setLogin({ token, userInfo }) {
   state.token = token
   state.userInfo = userInfo
   localStorage.setItem('token', token)
+  if (userInfo) {
+    localStorage.setItem('rehab-user', JSON.stringify(userInfo))
+  }
   if (userInfo && userInfo.fontSize) {
     setFontSize(userInfo.fontSize)
   }
@@ -52,6 +61,7 @@ export function clearLogin() {
   state.token = ''
   state.userInfo = null
   localStorage.removeItem('token')
+  localStorage.removeItem('rehab-user')
 }
 
 export function setFontSize(size) {

@@ -1,37 +1,37 @@
 [
   {
     "id": "phrase-001",
-    "content": "我身体不舒服，请来看看我",
+    "content": "我头晕或胸闷，请尽快来看我",
     "sortOrder": 1,
     "isActive": true
   },
   {
     "id": "phrase-002",
-    "content": "我身上有些疼痛，想请康复师帮我看看",
+    "content": "训练时这里疼，请帮我看看动作",
     "sortOrder": 2,
     "isActive": true
   },
   {
     "id": "phrase-003",
-    "content": "我需要起身或走动方面的帮助",
+    "content": "请扶我起身或陪我去洗手间",
     "sortOrder": 3,
     "isActive": true
   },
   {
     "id": "phrase-004",
-    "content": "我想咨询康复训练的动作或安排",
+    "content": "今天有点累，我想休息一会儿",
     "sortOrder": 4,
     "isActive": true
   },
   {
     "id": "phrase-005",
-    "content": "请帮我联系家人",
+    "content": "请帮我调整今天的康复训练",
     "sortOrder": 5,
     "isActive": true
   },
   {
     "id": "phrase-006",
-    "content": "我需要喝水或如厕方面的帮助",
+    "content": "请帮我联系家人或照护者",
     "sortOrder": 6,
     "isActive": true
   }

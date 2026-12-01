@@ -12,7 +12,7 @@ defineProps({
 <template>
   <article class="card quote-card" aria-live="polite">
     <div class="quote-icon">
-      <AppIcon name="quote" :size="32" />
+      <AppIcon name="quote" :size="24" />
     </div>
     <blockquote v-if="quote && quote.content" class="quote-text">
       “{{ quote.content }}”
@@ -29,25 +29,27 @@ defineProps({
 <style scoped>
 .quote-card {
   border-left: 5px solid var(--color-primary);
+  padding: 14px;
 }
 
 .quote-icon {
   display: flex;
   justify-content: center;
-  margin-bottom: 10px;
+  margin-bottom: 4px;
   color: var(--color-primary);
 }
 
 .quote-text {
+  margin: 0;
   color: var(--color-text);
-  font-size: var(--font-lg);
-  line-height: 1.8;
+  font-size: var(--font-base);
+  line-height: 1.5;
   text-align: center;
 }
 
 .quote-date {
   display: block;
-  margin-top: 12px;
+  margin-top: 6px;
   color: var(--color-text-secondary);
   font-size: var(--font-base);
   text-align: right;
